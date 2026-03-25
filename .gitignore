@@ -1,0 +1,21 @@
+# 环境变量（含 API 密钥）
+.env
+
+# 快照数据
+data/
+
+# 日志
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+lib/
+
+# IDE
+.vscode/
+.idea/

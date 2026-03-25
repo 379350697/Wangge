@@ -1,0 +1,4 @@
+# 核心依赖（websocket-client 和 python-dotenv 通常已预装）
+# 其余使用 Python 内置标准库 (urllib, json, hashlib, hmac)
+python-dotenv>=1.0.0
+websocket-client>=1.0.0
